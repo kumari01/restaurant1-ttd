@@ -90,10 +90,13 @@ const AboutSection = () => {
                         viewport={{ once: true, margin: "-100px" }}
                         transition={{ duration: 1, ease: "easeOut" }}
                     >
-                        <h4 className="text-[#4CAF50] font-medium tracking-widest uppercase mb-2 text-sm">Our Story</h4>
-                        <h2 className="text-4xl md:text-5xl lg:text-6xl font-serif font-bold leading-tight">
+                        <div className="font-poppins text-[#4CAF50] font-semibold tracking-[0.25em] uppercase mb-3 text-xs flex items-center gap-3">
+                            <span className="w-6 h-[1px] bg-[#4CAF50] inline-block"></span>
+                            Our Story
+                        </div>
+                        <h2 className="font-playfair text-4xl md:text-5xl lg:text-6xl font-semibold leading-tight text-white">
                             An Oasis <br />
-                            <span className="text-gray-400 font-light italic">Above the City</span>
+                            <span className="font-cormorant italic text-[#81C784] font-medium">Above the City</span>
                         </h2>
                     </motion.div>
 
@@ -102,7 +105,7 @@ const AboutSection = () => {
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true, margin: "-100px" }}
                         transition={{ duration: 1, delay: 0.2, ease: "easeOut" }}
-                        className="text-gray-300 text-lg leading-relaxed font-light"
+                        className="font-inter text-gray-300 text-lg leading-relaxed font-normal"
                     >
                         Located in the heart of Tadepalligudem, Sky Garden Family Restaurant is your premium escape. Recognized as the best rooftop restaurant in Tadepalligudem, we blend modern culinary arts with traditional flavors, set against the backdrop of an exquisite, lush garden ambience.
                     </motion.p>
@@ -112,10 +115,11 @@ const AboutSection = () => {
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true, margin: "-100px" }}
                         transition={{ duration: 1, delay: 0.4, ease: "easeOut" }}
-                        className="text-gray-400 text-base leading-relaxed font-light"
+                        className="font-inter text-gray-400 text-base leading-relaxed font-normal"
                     >
                         Whether it's a quiet dinner with loved ones or a grand family celebration, our ambient string lights, gentle breeze, and carefully curated menu — including the best biryani in Tadepalligudem — create memories that last forever.
                     </motion.p>
+
 
                     <motion.div
                         initial={{ opacity: 0, scale: 0.9 }}

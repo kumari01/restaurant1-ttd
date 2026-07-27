@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600&family=Inter:wght@400;500;600&family=Poppins:wght@400;500;600;700&display=swap');
 
 @import "tailwindcss";
 
@@ -9,9 +9,14 @@
   --color-dark-bg: #1F1F1F;
   --color-light-bg: #F8F9FA;
 
+  --font-cormorant: 'Cormorant Garamond', serif;
+  --font-playfair: 'Playfair Display', serif;
+  --font-inter: 'Inter', sans-serif;
+  --font-poppins: 'Poppins', sans-serif;
   --font-heading: 'Playfair Display', serif;
   --font-body: 'Poppins', sans-serif;
 }
+
 
 @layer base {
   html {
@@ -33,6 +38,31 @@
     font-family: var(--font-heading);
   }
 }
+
+/* Font Family Utility Classes */
+.font-cormorant {
+  font-family: 'Cormorant Garamond', serif !important;
+}
+
+.font-playfair {
+  font-family: 'Playfair Display', serif !important;
+}
+
+.font-inter {
+  font-family: 'Inter', sans-serif !important;
+}
+
+.font-poppins {
+  font-family: 'Poppins', sans-serif !important;
+}
+
+.accent-italic {
+  font-family: 'Cormorant Garamond', serif !important;
+  font-style: italic !important;
+  color: #4CAF50;
+  font-weight: 500;
+}
+
 
 /* Custom Scrollbar */
 ::-webkit-scrollbar {

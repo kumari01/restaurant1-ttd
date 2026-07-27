@@ -75,9 +75,16 @@ const GallerySection = () => {
                     viewport={{ once: true }}
                     transition={{ duration: 0.8 }}
                 >
-                    <span className="text-[#4CAF50] uppercase tracking-[0.2em] text-sm font-medium mb-4 block">Capturing Moments</span>
-                    <h2 className="text-4xl md:text-5xl lg:text-5xl font-serif text-white font-bold drop-shadow-lg">Gallery & Ambience</h2>
-                    <div className="w-24 h-1 bg-gradient-to-r from-transparent via-[#4CAF50] to-transparent mx-auto mt-8 opacity-50" />
+                    <span className="font-poppins text-[#4CAF50] uppercase tracking-[0.25em] text-xs font-semibold mb-3 flex items-center justify-center gap-3">
+                        <span className="w-6 h-[1px] bg-[#4CAF50] inline-block"></span>
+                        Capturing Moments
+                        <span className="w-6 h-[1px] bg-[#4CAF50] inline-block"></span>
+                    </span>
+                    <h2 className="font-playfair text-4xl md:text-5xl lg:text-6xl text-white font-semibold drop-shadow-lg">
+                        Gallery &amp; <span className="font-cormorant italic text-[#81C784] font-medium">Ambience</span>
+                    </h2>
+                    <div className="w-24 h-1 bg-gradient-to-r from-transparent via-[#4CAF50] to-transparent mx-auto mt-6 opacity-50" />
+
                 </motion.div>
             </div>
 

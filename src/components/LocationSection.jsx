@@ -16,8 +16,15 @@ const LocationSection = () => {
                         transition={{ duration: 0.8 }}
                         className="relative z-10 max-w-lg"
                     >
-                        <span className="text-[#4CAF50] uppercase tracking-[0.2em] text-sm font-medium mb-4 block">Visit Us</span>
-                        <h2 className="text-4xl md:text-5xl font-serif font-bold mb-10">Find Your Way to <br /> Sky Garden</h2>
+                        <span className="font-poppins text-[#4CAF50] uppercase tracking-[0.25em] text-xs font-semibold mb-3 flex items-center gap-3">
+                            <span className="w-6 h-[1px] bg-[#4CAF50] inline-block"></span>
+                            Visit Us
+                        </span>
+                        <h2 className="font-playfair text-4xl md:text-5xl font-semibold mb-10 text-white">
+                            Find Your Way to <br />
+                            <span className="font-cormorant italic text-[#81C784] font-medium">Sky Garden</span>
+                        </h2>
+
 
                         <div className="space-y-8">
                             <div className="flex items-start gap-6 group">

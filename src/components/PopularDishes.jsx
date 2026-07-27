@@ -97,9 +97,16 @@ const PopularDishes = () => {
                     transition={{ duration: 0.8 }}
                     className="text-center mb-20"
                 >
-                    <span className="text-[#4CAF50] uppercase tracking-[0.2em] text-sm font-medium mb-4 block">Our Specialties</span>
-                    <h2 className="text-4xl md:text-5xl lg:text-6xl font-serif text-white font-bold">Popular Dishes</h2>
-                    <div className="w-24 h-1 bg-gradient-to-r from-transparent via-[#4CAF50] to-transparent mx-auto mt-8 opacity-50" />
+                    <span className="font-poppins text-[#4CAF50] uppercase tracking-[0.25em] text-xs font-semibold mb-3 flex items-center justify-center gap-3">
+                        <span className="w-6 h-[1px] bg-[#4CAF50] inline-block"></span>
+                        Our Specialties
+                        <span className="w-6 h-[1px] bg-[#4CAF50] inline-block"></span>
+                    </span>
+                    <h2 className="font-playfair text-4xl md:text-5xl lg:text-6xl text-white font-semibold">
+                        Popular <span className="font-cormorant italic text-[#81C784] font-medium">Signatures</span>
+                    </h2>
+                    <div className="w-24 h-1 bg-gradient-to-r from-transparent via-[#4CAF50] to-transparent mx-auto mt-6 opacity-50" />
+
                 </motion.div>
 
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">

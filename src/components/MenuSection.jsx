@@ -81,8 +81,15 @@ const MenuSection = () => {
                     transition={{ duration: 0.8 }}
                     className="text-center mb-16"
                 >
-                    <span className="text-[#4CAF50] uppercase tracking-[0.2em] text-sm font-medium mb-4 block">Taste the Magic</span>
-                    <h2 className="text-4xl md:text-5xl lg:text-5xl font-serif font-bold">Our Exquisite Menu</h2>
+                    <span className="font-poppins text-[#4CAF50] uppercase tracking-[0.25em] text-xs font-semibold mb-3 flex items-center justify-center gap-3">
+                        <span className="w-6 h-[1px] bg-[#4CAF50] inline-block"></span>
+                        Taste the Magic
+                        <span className="w-6 h-[1px] bg-[#4CAF50] inline-block"></span>
+                    </span>
+                    <h2 className="font-playfair text-4xl md:text-5xl lg:text-6xl text-white font-semibold">
+                        Our <span className="font-cormorant italic text-[#81C784] font-medium">Exquisite</span> Menu
+                    </h2>
+
                 </motion.div>
 
                 {/* Categories Navigation */}

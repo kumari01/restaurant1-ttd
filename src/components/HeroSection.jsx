@@ -49,49 +49,42 @@ const HeroSection = () => {
                     initial={{ opacity: 0, y: 30 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 1, delay: 0.2 }}
-                    className="text-[#4CAF50] uppercase tracking-[0.4em] font-semibold text-xs md:text-sm mb-8 letter-spacing-wide"
+                    className="font-poppins text-[#4CAF50] uppercase tracking-[0.35em] font-semibold text-xs md:text-sm mb-6 flex items-center justify-center gap-3"
                     style={{
                         textShadow: '0 2px 8px rgba(0, 0, 0, 0.5)'
                     }}
                 >
-                    Welcome to
+                    <span className="w-8 h-[1px] bg-[#4CAF50] inline-block"></span>
+                    Sky Garden &middot; Tadepalligudem
+                    <span className="w-8 h-[1px] bg-[#4CAF50] inline-block"></span>
                 </motion.p>
 
                 <motion.h1
                     initial={{ opacity: 0, y: 30 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 1, delay: 0.5 }}
-                    className="text-5xl md:text-7xl lg:text-8xl font-serif font-bold text-white mb-3 tracking-wider"
+                    className="font-playfair text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-semibold text-white mb-4 leading-[1.15] tracking-tight max-w-5xl"
                     style={{
-                        textShadow: '0 10px 40px rgba(0, 0, 0, 0.8), 0 0 60px rgba(255, 255, 255, 0.3), 0 0 100px rgba(76, 175, 80, 0.2)'
+                        textShadow: '0 10px 40px rgba(0, 0, 0, 0.8), 0 0 60px rgba(255, 255, 255, 0.2)'
                     }}
                 >
-                    Sky Garden
+                    Where <em className="font-cormorant italic text-[#81C784] font-medium pr-2">Flavours</em> Meet<br />
+                    The Open Sky
                 </motion.h1>
 
-                <motion.h2
-                    initial={{ opacity: 0, y: 30 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{ duration: 1, delay: 0.7 }}
-                    className="text-2xl md:text-4xl lg:text-5xl font-serif font-light text-white/95 mb-6 tracking-[0.15em] uppercase"
-                    style={{
-                        textShadow: '0 8px 30px rgba(0, 0, 0, 0.7), 0 0 40px rgba(255, 255, 255, 0.2)'
-                    }}
-                >
-                    Family Restaurant
-                </motion.h2>
 
                 <motion.p
                     initial={{ opacity: 0, y: 20 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 1, delay: 0.9 }}
-                    className="text-base md:text-lg text-white/85 font-light mb-12 max-w-2xl mx-auto tracking-widest"
+                    className="font-inter text-base md:text-xl text-white/90 font-normal mb-10 max-w-2xl mx-auto leading-relaxed"
                     style={{
                         textShadow: '0 4px 15px rgba(0, 0, 0, 0.6)'
                     }}
                 >
-                    Authentic Taste • Garden Ambience • Premium Family Dining
+                    Experience delicious South &amp; North Indian cuisine with an enchanting garden ambience in Tadepalligudem.
                 </motion.p>
+
 
                 <motion.div
                     initial={{ opacity: 0, y: 20 }}
@@ -134,7 +127,7 @@ const HeroSection = () => {
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 transition={{ delay: 2, duration: 1 }}
-                className="absolute bottom-10 left-1/2 transform -translate-x-1/2 z-20 flex flex-col items-center"
+                className="absolute bottom-5 left-1/2 transform -translate-x-1/2 z-20 flex flex-col items-center"
             >
                 <span className="text-white/50 text-xs uppercase tracking-widest mb-2">Scroll</span>
                 <motion.div
